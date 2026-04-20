@@ -1,0 +1,379 @@
+<!-- 
+ENTAPA, JOHN GEMAR E.
+TALANQUINES, ATHEA GRACE O.
+Front-End Frontliners (BSIT-K33)
+Submitted to: Mr. Stephine Aldea
+-->
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Front End Frontliners</title>
+
+    <!--Bootstrap and JS CDN-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/fontfaces.css">
+    <link rel="stylesheet" href="css/main-style.css">
+    <link rel="stylesheet" href="css/containers.css">
+</head>
+
+
+<body>
+
+    <!--Navigation Bar-->
+    <nav class="navbar navbar-expand-md">
+        <div class="container-fluid">
+            <a class="navbar-brand">Front-end Frontliners</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTarget"
+                aria-controls="collapseTarget" aria-expanded="false">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapseTarget">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--Home Container-->
+    <div class="container-fluid homeContainer bg-success" id="home">
+        <div class="maxContainer">
+            <div class="mx-5 row">
+                <h1 class="heavy col-12">Hi! I am John Gemar</h1>
+                <h4 class="col-12">An aspiring Front-End Developer</h4>
+                <h6 class="col-12">A self-taught, always-learning, full-time artist and part-time coder!</h6>
+            </div>
+        </div>
+    </div>
+
+    <!--About Container-->
+    <div class="container-fluid aboutContainer bg-warning" id="about">
+        <div class="maxContainer p-3">
+            <div class="row" id="headerText">
+                <h1 class="heavy col-12">About Me</h1>
+                <h4 class="col-12">Get to know me better</h4>
+            </div>
+            <div class="row" id="bodyText">
+                <img class="col-12 col-sm-4" src="images/aboutme.jpg">
+                <h6 class="col-12 col-sm-8">I am John Gemar E. Entapa, 21 years old, an undergraduate of the Bachelor of
+                    Science in Information Technology (BSIT) from the University of Negros Occidental-Recoletos, Inc.
+                    (UNO-R).
+                    <hr>
+                    Ever since I was young, I was quite fascinated of how computer works. Born from the age of Windows
+                    XP, older computer models became my adult self reminscing. The bits and bytes of video and Facebook
+                    games that immersed my childhood entertainment made my interests pique.
+                    <hr>
+                    Now, over the years, I teach myself more and more. Intiuitvely and creatively. Under the College of
+                    Information Technology (CIT), I have developed to become a well-flown Falcon and during my time at
+                    the university, I have joined societies and organizations to hone my layouting skills.
+                </h6>
+            </div>
+        </div>
+    </div>
+
+    <!--Skills Container-->
+    <div class="container-fluid skillsContainer bg-success" id="skills">
+        <div class="maxContainer p-3">
+            <div class="row" id="headerText">
+                <h1 class="heavy col-12">Skills</h1>
+                <h4 class="col-12">Technologies I work with</h4>
+            </div>
+            <section class="row" id="skillsContent">
+                <section class="col-sm col-12">
+                    <i class="bi bi-window-dock"></i>
+                    <h4 class="bold" id="skillHeading">Front-End</h4>
+                    <div id="progress-bars">
+                        <h6 id="subskillHeading">HTML/CSS</h6>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:89%;"></div>
+                        </div>
+                        <h6 id="subskillHeading">JavaScript</h6>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:70%;"></div>
+                        </div>
+                        <h6 id="subskillHeading">PHP</h6>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:67%;"></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="col-sm col-12">
+                    <i class="bi bi-brush"></i>
+                    <h4 class="bold" id="skillHeading">Layout Design</h4>
+                    <div id="progress-bars">
+                        <h6 id="subskillHeading">Figma</h6>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:91%;"></div>
+                        </div>
+                        <h6 id="subskillHeading">Adobe Illustrator</h6>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:87%;"></div>
+                        </div>
+                        <h6 id="subskillHeading">Adobe Photoshop</h6>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:81%;"></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="col-sm col-12">
+                    <i class="bi bi-braces-asterisk"></i>
+                    <h4 class="bold" id="skillHeading">Programming</h4>
+                    <div id="progress-bars">
+                        <h6 id="subskillHeading">Java</h6>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:89%;"></div>
+                        </div>
+                        <h6 id="subskillHeading">Python</h6>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:87%;"></div>
+                        </div>
+                        <h6 id="subskillHeading">SQL</h6>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:81%;"></div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </div>
+    </div>
+
+    <!--Projects Container-->
+    <div class="container-fluid projectsContainer bg-warning" id="projects">
+        <div class="maxContainer p-3">
+            <div class="row" id="headerText">
+                <h1 class="heavy col-12">Projects</h1>
+                <h4 class="col-12">Some of my recent work</h4>
+            </div>
+            <section class="row" id="projectContent">
+                <section class="col-sm col-12">
+                    <img class="col-12" src="images/project1.jpg">
+                    <h4 class="bold" id="projectHeading">Silversite Static Website</h4>
+                    <div id="projectText">
+                        <h6 id="projectDescHeading">A pair project submitted as partial requirement of Applications
+                            Development subject. Aimed towards developing website creation proficiency, my pair and I
+                            made a static structure for CIT, as per project requirements.</h6>
+                        <button>View Project</button>
+                    </div>
+                </section>
+                <section class="col-sm col-12">
+                    <img class="col-12" src="images/project2.jpg">
+                    <h4 class="bold" id="projectHeading">Commissions</h4>
+                    <div id="projectText">
+                        <h6 id="projectDescHeading">A collection of commissioned illustrations and designs created for
+                            clients. Intended for personal use and portfolio development (and financial support).</h6>
+                        <button>View Project</button>
+                    </div>
+                </section>
+                <section class="col-sm col-12">
+                    <img class="col-12" src="images/project3.jpg">
+                    <h4 class="bold" id="projectHeading">Canteen Management System (Java-based GUI)</h4>
+                    <div id="projectText">
+                        <h6 id="projectDescHeading">As part of partial requirements under Data Structures and
+                            Algorithms, skills about data flow and GUI development were applied, specifically in Apache
+                            NetBeans IDE.</h6>
+                        <button>View Project</button>
+                    </div>
+                </section>
+            </section>
+        </div>
+    </div>
+
+    <!--Experience Container-->
+    <div class="container-fluid experienceContainer bg-success" id="experience">
+        <div class="maxContainer p-3">
+            <div class="row" id="headerText">
+                <h1 class="heavy col-12">Work Experience</h1>
+                <h4 class="col-12">My Professional Journey</h4>
+            </div>
+            <div class="centerWrapper">
+                <section class="row" id="experienceContent">
+                    <section class="col-12">
+                        <div id="iconWrap">
+                            <i class="bi bi-calendar-event"></i>
+                            <p>September 2025 - Present</p>
+                        </div>
+                        <h4 class="heavy" id="experienceHeading">Layout Artist</h4>
+                        <div id="experienceText">
+                            <h5 class="bold" id="companyHeading">CIT Chronicles</h5>
+                            <h6 id="experienceDescHeading">Accepted as a layout artist for the official publication of
+                                the College of Information Technology (CIT),
+                                my role is to create visually appealing and well-structured layouts for the magazine,
+                                ensuring
+                                that the content is presented in an engaging and organized manner.</h6>
+                        </div>
+                    </section>
+                </section>
+                <section class="row" id="experienceContent">
+                    <section class="col-12">
+                        <div id="iconWrap">
+                            <i class="bi bi-calendar-event"></i>
+                            <p>April 2024</p>
+                        </div>
+                        <h4 class="heavy" id="experienceHeading">16-hr Online Training of Principles of Graphic Design
+                        </h4>
+                        <div id="experienceText">
+                            <h5 class="bold" id="companyHeading">University of the Philippines Open University (UPOU)
+                                Massively Open Online Course (MOOC)</h5>
+                            <h6 id="experienceDescHeading">Successfully completed a 16-hour online training program on
+                                the Principles of Graphic Design, offered by the University of the Philippines Open
+                                University (UPOU) through their Massively Open Online Course (MOOC) platform. This
+                                training provided comprehensive insights into the fundamental principles of graphic
+                                design, enhancing my skills and knowledge in visual communication and design aesthetics.
+                            </h6>
+                        </div>
+                    </section>
+                </section>
+                <section class="row" id="experienceContent">
+                    <section class="col-12">
+                        <div id="iconWrap">
+                            <i class="bi bi-calendar-event"></i>
+                            <p>August 2023 - July 2024</p>
+                        </div>
+                        <h4 class="heavy" id="experienceHeading">Graphic Artist</h4>
+                        <div id="experienceText">
+                            <h5 class="bold" id="companyHeading">UNO-R Supreme Student Government Organization</h5>
+                            <h6 id="experienceDescHeading">Responsible for creating and designing visual materials for
+                                events and campaigns within the organization, ensuring consistency in branding and
+                                aesthetics across all platforms.</h6>
+                        </div>
+                    </section>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!--Education Container-->
+    <div class="container-fluid educationContainer bg-warning" id="education">
+        <div class="maxContainer p-3">
+            <div class="row" id="headerText">
+                <h1 class="heavy col-12">Education</h1>
+                <h4 class="col-12">My academic background</h4>
+            </div>
+            <div class="row" id="centerWrapper">
+                <section class="col-12" id="educationContent">
+                    <section>
+                        <i class="bi bi-mortarboard" id="bigIcon"></i>
+                        <div>
+                            <h4 class="heavy" id="degreeHeading">Bachelor of Science in Information Technology</h4>
+                            <h5 class="bold" id="schoolHeading">University of Negros Occidental Recoletos-Inc.</h5>
+                            <div id="iconWrap" class="calendarHeading">
+                                <i class="bi bi-calendar-event" id="calendar"></i>
+                                <p>2023 - 2027</p>
+                            </div>
+                            <div id="educationText">
+                                <h6>Enrolled in the Bachelor of Science in Information Technology program. Consistent
+                                    Deans Lister and avid layout artist honed from application of different societies.
+                                </h6>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+                <section class="col-12" id="educationContent">
+                    <section>
+                        <i class="bi bi-mortarboard" id="bigIcon"></i>
+                        <div>
+                            <h4 class="heavy" id="degreeHeading">STEM Graduate</h4>
+                            <h5 class="bold" id="schoolHeading">CST-R</h5>
+                            <div id="iconWrap" class="calendarHeading">
+                                <i class="bi bi-calendar-event" id="calendar"></i>
+                                <p>2019 - 2023</p>
+                            </div>
+                            <div id="educationText">
+                                <h6>Graduated with Higher Honors (96%) in the Senior High School STEM strand. Developed strong
+                                    analytical and problem-solving skills through rigorous coursework in science and
+                                    mathematics.</h6>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!--Contact Container-->
+    <div class="container-fluid contactContainer bg-success" id="contact">
+        <div class="maxContainer p-3">
+            <div class="row" id="headerText">
+                <h1 class="heavy col-12">Contact Me</h1>
+                <h4 class="col-12">Let's work together</h4>
+            </div>
+            <div id="contactWrapper">
+                <div class="row" id="contactContent">
+                    <section class="contactFlex col-md-6 col-12">
+                        <label>
+                            <h5>First Name</h5>
+                        </label>
+                        <input type="text" placeholder="Enter First Name">
+                    </section>
+                    <section class="contactFlex col-md-6 col-12">
+                        <label>
+                            <h5>Last Name</h5>
+                        </label>
+                        <input type="text" placeholder="Enter Last Name">
+                    </section>
+                </div>
+                <div class="row" id="contactContent">
+                    <section class="contactFlex col-md-12 col-12">
+                        <label>
+                            <h5>Email</h5>
+                        </label>
+                        <input type="text" placeholder="Enter Email">
+                    </section>
+                </div>
+                <div class="row" id="contactContent">
+                    <section class="contactFlex col-md-12 col-12">
+                        <label>
+                            <h5>Your Message</h5>
+                        </label>
+                        <textarea placeholder="Enter your message here"></textarea>
+                        <button>View Project</button>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footerSubcontainer">
+        <div class="maxContainer p-3">
+            <h1 class="heavy">Download and Check my Resume! </h1><button>Download</button>
+        </div>
+    </footer>
+
+    <footer class="footerContainer">
+        <div class="maxContainer p-3">
+            <h6 class="text-center">Copyright © 2026 Front-end Frontliners. All rights reserved.</h6>
+        </div>
+    </footer>
+</body>
+
+</html>

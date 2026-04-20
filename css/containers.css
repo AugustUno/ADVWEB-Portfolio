@@ -1,0 +1,105 @@
+:root {
+    --primary1: #81A416;
+    --primary2: #2A9B1F;
+    --primary3: #AD9F3C;
+    --secondary1: #32073F;
+    --secondary2: #A060FF;
+    --secondary3: #51225C;
+    --secondary4: #211A18;
+    --accent1: #3222E3;
+    --accent2: #1582E1;
+    --accent3: #007159;
+    --accent4: #cbcbcb;
+}
+
+nav {
+    background-color: var(--secondary1);
+
+    a {
+        color: var(--primary2) !important;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: var(--primary1) !important;
+    }
+}
+
+
+.maxContainer {
+    max-width: 1440px;
+    width: 100%;
+    height: fit-content;
+}
+
+.homeContainer {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    background-image: url(/images/frontliner1.png);
+    background-size: cover;
+}
+
+.aboutContainer {
+    display: flex;
+    align-items: center;
+    background-image: url(/images/bg1.png);
+    background-size: cover;
+}
+
+.skillsContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/images/bg2.png);
+    background-size: cover;
+}
+
+.projectsContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/images/bg3.png);
+    background-size: cover;
+}
+
+.experienceContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/images/bg2.png);
+    background-size: cover;
+}
+
+.educationContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/images/bg3.png);
+    background-size: cover;
+}
+
+.contactContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/images/bg2.png);
+    background-size: cover;
+}
+
+.footerSubcontainer {
+    background-image: url(/images/bg3.png);
+    background-size: cover;
+
+    div > h1 {
+        color: var(--primary3);
+    }
+}
+
+.footerContainer {
+    background-color: var(--secondary1);
+
+    h6 {
+        color: var(--primary2);
+    }
+}

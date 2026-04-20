@@ -1,0 +1,336 @@
+:root {
+    --primary1: #81A416;
+    --primary2: #2A9B1F;
+    --primary3: #AD9F3C;
+    --secondary1: #32073F;
+    --secondary2: #A060FF;
+    --secondary3: #51225C;
+    --secondary4: #211A18;
+    --accent1: #3222E3;
+    --accent2: #1582E1;
+    --accent3: #007159;
+    --accent4: #cbcbcb;
+}
+
+body {
+    font-family: 'Aileron', sans-serif;
+}
+
+h1 {
+    font-size: 34px;
+    color: var(--primary2);
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h4 {
+    font-size: 20px;
+    color: var(--secondary2);
+}
+
+h4#skillHeading {
+    font-size: 20px;
+    color: var(--primary3);
+}
+
+h4#projectHeading {
+    font-size: 20px;
+    color: var(--primary3);
+}
+
+h4#experienceHeading {
+    font-size: 20px;
+    color: var(--primary3);
+}
+
+h4#degreeHeading {
+    font-size: 20px;
+    color: var(--primary3);
+}
+
+div.calendarHeading{
+    color: var(--primary2);
+}
+
+h5 {
+    font-size: 16px;
+}
+
+h5#companyHeading {
+    font-size: 16px;
+    color: var(--primary3);
+}
+
+h5#schoolHeading {
+    font-size: 16px;
+    color: var(--accent2);
+}
+
+h6 {
+    font-size: 14px;
+    color: var(--primary3);
+}
+
+h6#subskillHeading {
+    font-size: 14px;
+    color: var(--accent2);
+}
+
+h6#experienceDescHeading {
+    font-size: 14px;
+    color: var(--primary2)
+}
+
+h6#projectDescHeading {
+    font-size: 14px;
+    color: var(--primary2);
+}
+
+p {
+    font-size: 12px;
+}
+
+.black {
+    font-weight: 900;
+}
+
+.heavy {
+    font-weight: 800;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.semibold {
+    font-weight: 500;
+}
+
+.regular {
+    font-weight: 400;
+}
+
+.light {
+    font-weight: 300;
+}
+
+.thin {
+    font-weight: 200;
+}
+
+.ultralight {
+    font-weight: 100;
+}
+
+em {
+    font-style: italic;
+}
+
+label {
+    color: var(--primary3);
+}
+
+button {
+    background-color: var(--primary2);
+    color: var(--secondary4);
+    font-size: 12px;
+    margin: 0.5rem;
+    border: none;
+}
+
+div #headerText {
+    padding: 1rem 0px;
+    text-align: center;
+}
+
+div #bodyText {
+    text-align: justify;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+div #skillsContent {
+    display: flex;
+    gap: 10px;
+
+    section {
+        border: 2px solid var(--accent3);
+        padding: 1rem;
+        margin-bottom: 2rem;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+
+        i {
+            font-size: 7em;
+            color: var(--accent2);
+        }
+
+        #progress-bars {
+            justify-content: start;
+            align-items: flex-start;
+            text-align: left;
+            width: 100%;
+        }
+    }
+}
+
+div #centerWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+div #contactWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div #projectContent {
+    display: flex;
+    gap: 10px;
+
+    section {
+        margin-bottom: 2rem;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+
+        img {
+            width: auto;
+            height: 25vh;
+            object-fit: cover;
+        }
+
+        #projectText {
+            text-align: justify;
+            align-items: center;
+        }
+    }
+}
+
+div #experienceContent {
+    display: flex;
+    gap: 10px;
+
+    section {
+        border: 2px solid var(--accent3);
+        padding: 1rem;
+        margin-bottom: 2rem;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+
+        #iconWrap {
+            display: flex;
+            font-size: 0.7rem;
+            gap: 5px;
+            color: var(--accent2);
+        }
+
+        #experienceContent {
+            text-align: justify;
+            align-items: center;
+        }
+    }
+}
+
+div #educationContent {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    max-width: 700px;
+
+    section {
+        border: 2px solid var(--accent3);
+        padding: 1rem;
+        margin-bottom: 2rem;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 10px;
+
+        #bigIcon {
+            font-size: 4rem;
+            color: var(--primary1);
+        }
+
+        #iconWrap {
+            display: flex;
+            font-size: 0.7rem;
+            gap: 5px;
+        }
+
+        #educationText {
+            text-align: justify;
+            align-items: center;
+            h6 {
+                color: var(--primary2);
+            }
+        }
+    }
+}
+
+div #contactWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+    button {
+        align-self: flex-end;
+    }
+}
+
+div #contactContent {
+    width: 100%;
+    max-width: 800px;
+
+    .contactFlex {
+        display: flex;
+        flex-direction: column;
+        padding: 1rem;
+
+        input, textarea {
+            width: 100%;
+        }
+    }
+
+    button {
+        margin: 0.5rem 0;
+    }
+}
+
+
+.progress {
+    background-color: var(--accent4);
+}
+
+.progress-bar {
+    background-color: var(--primary2);
+    padding-bottom: 1rem;
+}
+
+footer .maxContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+    h1 {
+        margin: 0;
+    }
+
+    button {
+        white-space: nowrap;
+    }
+}
